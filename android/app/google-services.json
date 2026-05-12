@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "874213602302",
+    "project_id": "krishiseva-8a33a",
+    "storage_bucket": "krishiseva-8a33a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:874213602302:android:47d86641811eb9393fc6af",
+        "android_client_info": {
+          "package_name": "com.hyperbeep.krishiseva"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB58BIhCNRhzYBzWR3wAdaOqCfoeSjHgtA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
